@@ -1,0 +1,31 @@
+{
+  "name": "in-memory-cache-ts",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript in-memory cache with TTL, LRU eviction, async decorator, and hit/miss stats.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "test": "jest --passWithNoTests"
+  },
+  "keywords": [
+    "typescript",
+    "cache",
+    "in-memory-cache",
+    "ttl",
+    "lru",
+    "decorator",
+    "performance",
+    "software-engineering"
+  ],
+  "author": "Taha Shahid Alvi",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.3.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
